@@ -49,3 +49,24 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Additional cryptographic material
+*.gpg
+*.kbx
+*.jks
+*.keystore
+*.der
+*.p8
+*.kdbx
+
+# Kerberos credentials and stash files
+krb5cc_*
+.k5.*
+
+# Additional SSH private keys
+id_dsa
+ssh_host_*_key
+
+# Backups
+*.bak
+backups/

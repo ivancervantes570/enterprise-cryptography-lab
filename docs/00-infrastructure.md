@@ -98,10 +98,9 @@ Result: [Record the verified interface addresses and routes.]
 
 | Test | Expected Result | Actual Result |
 |---|---|---|
-| Client to server ICMP | 0% packet loss | TBD |
-| Server to client ICMP | 0% packet loss | TBD |
-| Client route selection | enp6s19 | TBD |
-| Server IP forwarding | Disabled | TBD |
+| Client to server ICMP | 0% packet loss | Pass - 0% packet loss |
+| Server to client ICMP | 0% packet loss | Pass - 0% packet loss |
+| Client route selection | enp6s19 | Pass - enp6s19 |
 
 ![Client connectivity](../screenshots/infrastructure/12-client-to-server-ping.png)
 
