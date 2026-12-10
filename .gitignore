@@ -1,0 +1,51 @@
+# Cryptographic private keys
+*.key
+*.pem
+*.p12
+*.pfx
+*.keytab
+*.private
+*.kdb
+*.ovpn
+*.secrets
+
+# SSH private keys
+id_rsa
+id_ed25519
+id_ecdsa
+
+# Sensitive directories
+secrets/
+private/
+credentials/
+.gnupg/
+.ssh/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Raw network captures
+*.pcap
+*.pcapng
+
+# Virtual machine images
+*.iso
+*.qcow2
+*.vmdk
+*.vhdx
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Dependencies
+node_modules/
+__pycache__/
+.venv/
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
