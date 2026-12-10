@@ -1,0 +1,4 @@
+sudo ufw default deny incoming
+sudo ufw default allow outgoing
+sudo ufw allow in on ens19 from 192.168.77.0/24 to any port 22 proto tcp
+sudo ufw enable
