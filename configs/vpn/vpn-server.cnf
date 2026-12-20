@@ -1,0 +1,7 @@
+[vpn_server]
+basicConstraints = critical, CA:FALSE
+keyUsage = critical, digitalSignature, keyEncipherment
+extendedKeyUsage = serverAuth
+subjectAltName = DNS:vpn-server,IP:192.168.77.10
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid,issuer
